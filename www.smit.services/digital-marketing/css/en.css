@@ -1,0 +1,74 @@
+body,p,.tq_plans .tq_plan_title ul li{
+    font-family: TheSans !important;
+}
+.navigation .navbar-default .navbar-nav {
+    float: left;
+    margin-left: -45px;
+}
+.navigation .navbar-default .nav-left {
+    float: right;
+}
+.logo .logo1 {
+    width: 100px;
+    height: 40px;
+}
+.navigation .logo{margin-top: 12px;}
+.menu-item-has-children span{left: auto !important;right: -4px;}
+.navigation .navbar-default .nav-left li a.btn{margin-right: 0;margin-left: 5px;}
+.saudi_popover{left: auto;right: 0;transform: none;}
+.sub-menu{padding-left: 0;}
+.tq_plans .tq_plan_title ul li:before {
+    content: "\f105";
+    margin-left: 0;
+    margin-right: 5px;
+}
+.footer-top ul.bottom-nav{float: left;}
+.footer-top ul.info li span,.footer-top ul.info li span i {
+    margin-right: 3px;
+    margin-left: 0;
+}
+footer .footer-nav {
+    float: left !important;
+}
+footer .icons {
+    float: right !important;
+}
+.tq_service .block{direction: ltr;}
+.tq_service .block a span {
+    transform: rotate(180deg);
+    margin-right: 0;
+    margin-left: 5px;
+}
+
+
+@media (max-width: 1200px){
+    .navigation .navbar-default .navbar-nav {
+    margin-left: -35px;
+}
+}
+
+@media (max-width: 991px){
+    .clicker,.contact_mobile li {
+        float: right;
+    }
+    .overlay{right: auto;left: 0;}
+    .navigation .navbar-default .nav-left li a .caret{margin-left: 0;}
+    .overlay-content{text-align: left;}
+    .navigation .navbar-default .navbar-nav li:hover a {
+    padding-right: 0!important;
+    padding-left: 30px!important;
+}
+.menu-item-has-children span{right: 50px;}
+.navigation .navbar-default .navbar-nav li.menu-item-has-children:hover span{right: 30px;}
+.navigation .navbar-default .navbar-nav li:after{left: -23px;right: auto;}
+.navigation .navbar-default .navbar-nav li:hover:after{left: -12px;}
+.overlay .closebtn{right: 10px;left: auto;}
+.navigation .navbar-default .nav-left li.menu-item-has-children .sub-menu{left: 0;right: auto;}
+}
+
+@media (max-width: 768px){
+    .saudi_popover_mobile {
+        right: 0 !important;
+        left: auto !important;
+    }
+}

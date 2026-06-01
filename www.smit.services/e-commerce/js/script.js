@@ -1,0 +1,7 @@
+function openNav(){document.getElementById("myNav").style.width="250px",document.getElementById("body-overlay").style.display="block",$("#myNav").removeClass("width"),$("#body-overlay").removeClass("opacity")}function closeNav(){document.getElementById("myNav").style.width="0",document.getElementById("body-overlay").style.display="none"}$(document).ready(function(){(new WOW).init(),$(window).on("load",function(){$("#tq_service_slider").owlCarousel({autoplay:!0,autoplayTimeout:3e3,autoplayHoverPause:!0,dots:!1,loop:!0,lazyLoad:!1,rtl:!0,nav:!1,smartSpeed:1e3,margin:15,responsive:{0:{items:1},460:{items:2},640:{items:3},1024:{items:4}}})}),$(window).on("load",function(){$("#gallery_slider").owlCarousel({autoplay:!0,autoplayTimeout:3e3,autoplayHoverPause:!0,dots:!1,loop:!0,lazyLoad:!1,rtl:!0,nav:!1,smartSpeed:1e3,margin:20,responsive:{0:{items:3},550:{items:5}}})}),$(document).mouseup(function(e){var o=$(".sub-menu"),t=$("#myNav, .clicker");o.is(e.target)||0!==o.has(e.target).length||o.removeClass("show"),t.is(e.target)||0!==t.has(e.target).length||(t.addClass("width"),$("#body-overlay").addClass("opacity"))}),$("html").niceScroll({cursorcolor:"#8b1a1c",cursorwidth:"7px",cursorborder:"none",autohidemode:!0,zindex:"9999",scrollspeed:30}),$(".close-btn").click(function(){$(".mysearch").slideToggle()})}),setTimeout(function(){document.getElementById("bubble-image").style.display="block"},3500);
+
+
+
+	$(document).on("click",".close_popup",function() {
+			$('.main_popup').hide("easing");
+		});

@@ -1,0 +1,60 @@
+.navigation .navbar-default .nav-left{float: right;}
+.saudi .saudi_popover.active {
+    left: auto;
+    right: 16%;
+    transform: none;
+}
+.navigation .navbar-default .nav-left li a.btn{margin-right: 0;margin-left: 5px;width: 100px;}
+.sub-menu{padding-left: 0;}
+.navigation .navbar-default .navbar-nav {
+    float: left;
+    margin-left: -50px;
+    margin-right: 0;
+}
+.navigation .navbar-default .nav-left li a, .navigation .navbar-default .navbar-nav li a{font-size: 14px;}
+.main_sec_feature .shape_main{right: auto;left: -170px;}
+.btn{border-radius: 0 25px 25px 25px;}
+.feature ul li img{margin-right: 20px;margin-left: 0;}
+.service .service_img{margin-left: 0;margin-right: 15px;}
+.title{padding-left: 0;padding-right: 60px;}
+.title:after{right: 0;left: auto;}
+.price .tab-content .block ul li span{left: 0;right: auto;}
+.price .tab-content .block ul li{padding-left: 30px;padding-right: 0;}
+.gallery .gallery_header{float: left;}
+.gallery .gallery_header+.btn{float: right;}
+.gallery .par{text-align: left;}
+.gallery .item{direction: ltr;}
+.gallery .block .over_block span{margin-right: 15px;margin-left: 0;}
+.footer-top ul.info li span{margin-right: 3px;margin-left: 0;}
+.navigation .navbar-default .navbar-nav li:last-child{margin-right: 0;}
+.overlay{left: 0;right: auto;}
+
+
+@media (max-width:1200px){
+	.navigation .navbar-default .navbar-nav{margin-left: -30px;}
+	.navigation .navbar-default .nav-left li a.btn{width: 80px;}
+	.navigation .navbar-default .nav-left li a, .navigation .navbar-default .navbar-nav li a{font-size: 13px;}
+	.navigation .navbar-default .navbar-nav li{margin: 0;}
+	.main_sec_feature .shape_main{left: -125px;}
+	.clicker{float: right;}
+	.contact_mobile li{float: right;}
+}
+
+@media (max-width:991px){
+	.saudi_popover_mobile{right: 0;}
+	.navigation .navbar-default .nav-left{float: left;}
+	.overlay-content{text-align: left;}
+	.navigation .navbar-default .nav-left li a, .navigation .navbar-default .navbar-nav li a{font-size: 15px;}
+	.navigation .navbar-default .navbar-nav li:after{left: -23px;right: auto;}
+	.navigation .navbar-default .navbar-nav li:hover:after{left: -12px;}
+	.navigation .navbar-default .navbar-nav li:hover a{padding-right: 0 !important;padding-left: 30px !important;}
+	.navigation .navbar-default .nav-left li a.btn{margin-top: 10px;}
+	.navigation .navbar-default .nav-left li.menu-item-has-children .sub-menu {right: auto;left: 15px;transform: none;width: 90%;}
+	.navigation .navbar-default .nav-left li.menu-item-has-children .sub-menu li a{padding: 5px 0 !important;}
+	.sub-menu{top: 38px;}
+}
+
+@media (max-width:768px;){
+	.clicker{float: right;}
+	.contact_mobile li{float: right;}
+}

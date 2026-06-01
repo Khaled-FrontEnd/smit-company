@@ -1,0 +1,9 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+www.tqniait.com	TRUE	/	FALSE	1999999999	WHMCSkYyBra152yfK	55370803e2be7ca5493f6a592f097be5
+.onesignal.com	TRUE	/	FALSE	1999999999	__cf_bm	TWn8a2pfygfUt6wUlG6LEIv3k5H0yQ8_eEDBlUZYpIU-1753855616-1.0.1.1-1opdKl5KNr5Hgf1m_sPbdLVAgOx4iOQoo0RVy.KOBUVor37FHazOxAMXgbqJS0H2Y1w9GKms669kyXbNNL4MOSMNN3DnYzINARa9OnCtkuo
+cdn.onesignal.com	TRUE	/	FALSE	1999999999	SameSite	None
+.whatsapp.com	TRUE	/	FALSE	1999999999	wa_lang_pref	en
+whatsapp.com	TRUE	/	FALSE	1999999999	SameSite	deleted
+api.whatsapp.com	TRUE	/	FALSE	1999999999	SameSite	deleted
+
